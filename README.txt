@@ -1,21 +1,22 @@
 Dr. Han Healthcare - Website source code
 =========================================
 
-index.html            Main site (red, light theme with animated banner and Meril section)
-index-teal-dark.html  Earlier teal/navy version (backup)
-
-Each file is self-contained: all HTML, CSS and JavaScript are inside the one file.
-Only the Google Fonts (Fraunces, Inter) load from the internet.
+index.html      The complete website (HTML, CSS and JavaScript in one file)
+DrHan_logo.svg  Company logo
 
 To view: double-click index.html to open it in any browser.
 
-To publish (free):
-  1. Go to https://app.netlify.com/drop
-  2. Drag this whole folder onto the page.
-  3. Your site is live. Add your own domain under Domain settings.
+To publish on GitHub Pages: upload index.html to the DrHan-Site repository
+(Add file > Upload files > Commit changes).
 
-To edit:
-  - Open index.html in a code editor (VS Code is free).
-  - Replace "[Add company email]" and "[Add company phone]" in the Contact section.
-  - Colours are set at the top of the <style> block (--teal is the main red accent).
-  - Meril specialty areas and descriptions are in the "MERIL WHEEL" script near the bottom.
+Contact form
+  Enquiries are sent to drhanhealthcare@drhanhealthcare.com through FormSubmit (formsubmit.co).
+  The FIRST time someone submits the form, FormSubmit emails that inbox an activation link.
+  Click it once; after that, every enquiry arrives by email.
+
+WhatsApp button
+  Opens a chat with +91 91500 13202. To change the number, search index.html for "wa.me/".
+
+To edit
+  - Colours are at the top of the <style> block (--teal is the main red accent).
+  - The 17 specialty areas are in the "PRODUCT RANGE WHEEL" script near the bottom.
