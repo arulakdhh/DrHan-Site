@@ -2,7 +2,8 @@ Dr. Han Healthcare - Website source code
 =========================================
 
 index.html      The complete website (HTML, CSS and JavaScript in one file)
-DrHan_logo.svg  Company logo
+DrHan_logo.svg  Company logo (vector)
+DrHan_logo.png  Company logo (original image)
 
 To view: double-click index.html to open it in any browser.
 
