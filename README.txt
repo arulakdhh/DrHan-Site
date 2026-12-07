@@ -20,3 +20,12 @@ WhatsApp button
 To edit
   - Colours are at the top of the <style> block (--teal is the main red accent).
   - The 17 specialty areas are in the "PRODUCT RANGE WHEEL" script near the bottom.
+
+Service area (Tamil Nadu & Pondicherry only)
+  - The form requires a delivery PIN code. Accepted: 600000-649999 (Tamil Nadu, Pondicherry, Karaikal),
+    plus 673310 (Mahe) and 533464 (Yanam).
+  - If a GSTIN is entered it must start with 33 (Tamil Nadu) or 34 (Puducherry).
+  - "Supply partner" enquiries (manufacturers) are not restricted.
+  - Visitors whose internet location looks outside TN/Pondicherry see a notice (not a block).
+    Location is looked up from get.geojs.io (fallback: ipwho.is).
+  - To change the rules, search index.html for "SERVICE AREA CHECKS".
