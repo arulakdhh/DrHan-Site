@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Han Healthcare Pvt. Ltd. — Medical Devices Distribution (Red Lite)</title>
+<title>Dr. Han Healthcare Pvt. Ltd. — Medical Devices Distribution</title>
 <meta name="description" content="Dr. Han Healthcare Private Limited — medical devices distribution across Chennai, Tamil Nadu and Pondicherry.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMjQwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjI0MCI+CiAgPGcgZmlsbD0iI0ZGOUE5QSI+PGNpcmNsZSBjeD0iMTU0LjUiIGN5PSIxOTYuNSIgcj0iMzgiLz48Y2lyY2xlIGN4PSIxOTYuNSIgY3k9IjE1NC41IiByPSIzOCIvPjxjaXJjbGUgY3g9IjE1NC41IiBjeT0iNDIuNSIgcj0iMzgiLz48Y2lyY2xlIGN4PSIxOTYuNSIgY3k9Ijg0LjUiIHI9IjM4Ii8+PGNpcmNsZSBjeD0iODQuNSIgY3k9IjE5Ni41IiByPSIzOCIvPjxjaXJjbGUgY3g9IjQyLjUiIGN5PSIxNTQuNSIgcj0iMzgiLz48Y2lyY2xlIGN4PSI4NC41IiBjeT0iNDIuNSIgcj0iMzgiLz48Y2lyY2xlIGN4PSI0Mi41IiBjeT0iODQuNSIgcj0iMzgiLz48Y2lyY2xlIGN4PSIxMTkuNSIgY3k9IjExOS41IiByPSI3NyIvPjwvZz4KICA8ZyBmaWxsPSIjRkYzMTMxIj48ZWxsaXBzZSBjeD0iMTE3IiBjeT0iMTE5IiByeD0iMTMuNSIgcnk9Ijk0Ii8+PGVsbGlwc2UgY3g9IjExNyIgY3k9IjExOSIgcng9IjkxIiByeT0iMTMiLz48L2c+Cjwvc3ZnPg==">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -355,8 +355,8 @@ form{box-shadow:0 30px 60px rgba(120,20,30,.12)}
 @media (max-width:560px){.badge{display:none}.halo{display:none}}
 
 /* ===== PRODUCT RANGE SECTION ===== */
-.meril{background:linear-gradient(180deg,#fff,#fff4f4);overflow:hidden}
-.meril-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;margin-top:40px}
+.products{background:linear-gradient(180deg,#fff,#fff4f4);overflow:hidden}
+.products-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;margin-top:40px}
 .wheel{position:relative;width:min(560px,100%);aspect-ratio:1;margin:auto;--R:42%}
 .spokes{position:absolute;inset:0;width:100%;height:100%;animation:spin 80s linear infinite}
 .wheel.paused .spokes,.wheel.paused .orbit,.wheel.paused .vnode{animation-play-state:paused}
@@ -392,7 +392,7 @@ form{box-shadow:0 30px 60px rgba(120,20,30,.12)}
 .vchips{display:none;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:40px}
 .vchip{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.88rem;font-weight:600;color:var(--navy);box-shadow:0 4px 12px rgba(120,20,30,.05)}
 .vchip span{font-size:1.1rem}
-@media (max-width:1000px){.meril-grid{grid-template-columns:1fr}}
+@media (max-width:1000px){.products-grid{grid-template-columns:1fr}}
 @media (max-width:640px){
   .vnode{width:46px;height:46px;margin:-23px;transform:rotate(calc(var(--i)*360deg/17)) translateY(-40vw) rotate(calc(var(--i)*-360deg/17))}
   .vnode .vic{font-size:1.15rem}.vnode .vlbl{display:none}
@@ -520,7 +520,7 @@ footer .logo span:last-child{color:#fff}
       <li><a href="#story">Our Story</a></li>
       <li><a href="#segments">Who We Serve</a></li>
       <li><a href="#how">How We Work</a></li>
-      <li><a href="#meril">Products</a></li>
+      <li><a href="#products">Products</a></li>
       <li><a href="#coverage">Coverage</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
@@ -763,12 +763,12 @@ footer .logo span:last-child{color:#fff}
 
 
 <!-- PRODUCT RANGE -->
-<section class="meril" id="meril">
+<section class="products" id="products">
   <div class="container">
     <div class="reveal" style="text-align:center"><span class="eyebrow">Our Product Range</span>
     <h2 class="section-title">One supplier, <span style="color:var(--teal)">17 specialty areas</span></h2>
     <p class="section-sub" style="margin:auto">Dr. Han Healthcare supplies medical devices across 17 specialty areas to hospitals, clinics and diagnostic centres. Hover or tap any area to learn more.</p></div>
-    <div class="meril-grid">
+    <div class="products-grid">
       <div class="wheel reveal zoom" id="wheel">
         <svg class="spokes" viewBox="0 0 100 100" id="spokes"></svg>
         <div class="orbit" id="orbit"><button class="vnode" data-i="0" style="--i:0"><span class="vic">❤️</span><span class="vlbl">Cardiovascular</span></button><button class="vnode" data-i="1" style="--i:1"><span class="vic">🦴</span><span class="vlbl">Orthopedics</span></button><button class="vnode" data-i="2" style="--i:2"><span class="vic">🩼</span><span class="vlbl">Trauma</span></button><button class="vnode" data-i="3" style="--i:3"><span class="vic">🤖</span><span class="vlbl">Surgical Robotics</span></button><button class="vnode" data-i="4" style="--i:4"><span class="vic">✂️</span><span class="vlbl">Endo-Surgery</span></button><button class="vnode" data-i="5" style="--i:5"><span class="vic">🧪</span><span class="vlbl">Diagnostics</span></button><button class="vnode" data-i="6" style="--i:6"><span class="vic">👂</span><span class="vlbl">ENT</span></button><button class="vnode" data-i="7" style="--i:7"><span class="vic">🦵</span><span class="vlbl">Peripheral Intervention</span></button><button class="vnode" data-i="8" style="--i:8"><span class="vic">🫘</span><span class="vlbl">Urology Solutions</span></button><button class="vnode" data-i="9" style="--i:9"><span class="vic">🫀</span><span class="vlbl">Cardiac Surgery</span></button><button class="vnode" data-i="10" style="--i:10"><span class="vic">🛏️</span><span class="vlbl">Critical Care</span></button><button class="vnode" data-i="11" style="--i:11"><span class="vic">🛡️</span><span class="vlbl">360° Infection Prevention</span></button><button class="vnode" data-i="12" style="--i:12"><span class="vic">🏃</span><span class="vlbl">Sports Medicine</span></button><button class="vnode" data-i="13" style="--i:13"><span class="vic">🦷</span><span class="vlbl">O Dent</span></button><button class="vnode" data-i="14" style="--i:14"><span class="vic">🧬</span><span class="vlbl">Genomics</span></button><button class="vnode" data-i="15" style="--i:15"><span class="vic">🤰</span><span class="vlbl">Genesis — Women's Health</span></button><button class="vnode" data-i="16" style="--i:16"><span class="vic">😴</span><span class="vlbl">Sleep Health Solution</span></button></div>
